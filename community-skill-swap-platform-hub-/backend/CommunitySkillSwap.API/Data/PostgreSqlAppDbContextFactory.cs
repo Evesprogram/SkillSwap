@@ -1,0 +1,22 @@
+using Microsoft.EntityFrameworkCore;
+using Microsoft.EntityFrameworkCore.Design;
+
+namespace SkillSwap.Api.Data;
+
+/// <summary>
+/// Design-time factory for generating and maintaining PostgreSQL EF Core migrations.
+/// </summary>
+public class PostgreSqlAppDbContextFactory : IDesignTimeDbContextFactory<AppDbContext>
+{
+    public AppDbContext CreateDbContext(string[] args)
+    {
+        var optionsBuilder = new DbContextOptionsBuilder<AppDbContext>();
+        var connectionString = Environment.GetEnvironmentVariable("ConnectionStrings__DefaultConnection")
+            ?? "Host=localhost;Port=5432;Database=CommunitySkillSwapDb;Username=skillswap;Password=LocalDevPassword123!";
+        optionsBuilder.UseNpgsql(
+            connectionString,
+            b => b.MigrationsAssembly(typeof(AppDbContext).Assembly.FullName));
+
+        return new AppDbContext(optionsBuilder.Options);
+    }
+}

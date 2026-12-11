@@ -1,0 +1,59 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SkillSwap.Api", "backend\SkillSwap.Api\SkillSwap.Api.csproj", "{1F1E8C17-2C6A-4F52-9A42-2A6C8E7B2026}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "community-skill-swap-platform-hub-", "community-skill-swap-platform-hub-", "{9164C848-0E6C-20A0-EE37-10788833EC27}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "backend", "backend", "{1EEB935D-AEC4-8AA1-4328-31F26CCC2CFB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "CommunitySkillSwap.API", "CommunitySkillSwap.API", "{EC635D4E-F2E5-2CAB-9912-46723DABF9D1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CommunitySkillSwap", "community-skill-swap-platform-hub-\backend\CommunitySkillSwap.API\CommunitySkillSwap.csproj", "{E3A27C51-5B80-4963-A975-60D8E1A4910F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1F1E8C17-2C6A-4F52-9A42-2A6C8E7B2026}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1F1E8C17-2C6A-4F52-9A42-2A6C8E7B2026}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1F1E8C17-2C6A-4F52-9A42-2A6C8E7B2026}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{1F1E8C17-2C6A-4F52-9A42-2A6C8E7B2026}.Debug|x64.Build.0 = Debug|Any CPU
+		{1F1E8C17-2C6A-4F52-9A42-2A6C8E7B2026}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{1F1E8C17-2C6A-4F52-9A42-2A6C8E7B2026}.Debug|x86.Build.0 = Debug|Any CPU
+		{1F1E8C17-2C6A-4F52-9A42-2A6C8E7B2026}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1F1E8C17-2C6A-4F52-9A42-2A6C8E7B2026}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1F1E8C17-2C6A-4F52-9A42-2A6C8E7B2026}.Release|x64.ActiveCfg = Release|Any CPU
+		{1F1E8C17-2C6A-4F52-9A42-2A6C8E7B2026}.Release|x64.Build.0 = Release|Any CPU
+		{1F1E8C17-2C6A-4F52-9A42-2A6C8E7B2026}.Release|x86.ActiveCfg = Release|Any CPU
+		{1F1E8C17-2C6A-4F52-9A42-2A6C8E7B2026}.Release|x86.Build.0 = Release|Any CPU
+		{E3A27C51-5B80-4963-A975-60D8E1A4910F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E3A27C51-5B80-4963-A975-60D8E1A4910F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E3A27C51-5B80-4963-A975-60D8E1A4910F}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{E3A27C51-5B80-4963-A975-60D8E1A4910F}.Debug|x64.Build.0 = Debug|Any CPU
+		{E3A27C51-5B80-4963-A975-60D8E1A4910F}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{E3A27C51-5B80-4963-A975-60D8E1A4910F}.Debug|x86.Build.0 = Debug|Any CPU
+		{E3A27C51-5B80-4963-A975-60D8E1A4910F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E3A27C51-5B80-4963-A975-60D8E1A4910F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E3A27C51-5B80-4963-A975-60D8E1A4910F}.Release|x64.ActiveCfg = Release|Any CPU
+		{E3A27C51-5B80-4963-A975-60D8E1A4910F}.Release|x64.Build.0 = Release|Any CPU
+		{E3A27C51-5B80-4963-A975-60D8E1A4910F}.Release|x86.ActiveCfg = Release|Any CPU
+		{E3A27C51-5B80-4963-A975-60D8E1A4910F}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{1EEB935D-AEC4-8AA1-4328-31F26CCC2CFB} = {9164C848-0E6C-20A0-EE37-10788833EC27}
+		{EC635D4E-F2E5-2CAB-9912-46723DABF9D1} = {1EEB935D-AEC4-8AA1-4328-31F26CCC2CFB}
+		{E3A27C51-5B80-4963-A975-60D8E1A4910F} = {EC635D4E-F2E5-2CAB-9912-46723DABF9D1}
+	EndGlobalSection
+EndGlobal

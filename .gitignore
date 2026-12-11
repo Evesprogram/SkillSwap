@@ -1,0 +1,13 @@
+
+# .NET and Visual Studio
+bin/
+obj/
+.vs/
+*.user
+
+# Secrets
+.env
+.env.*
+
+# Archives
+*.zip

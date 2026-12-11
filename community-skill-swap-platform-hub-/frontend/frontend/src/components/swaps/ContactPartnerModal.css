@@ -1,0 +1,367 @@
+/* ==========================================================
+   CONTACT PARTNER MODAL STYLES (SkillSwap SA)
+   ========================================================== */
+
+.contact-modal-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1100;
+  padding: 20px;
+  animation: modalFadeIn 0.2s ease-out;
+  box-sizing: border-box;
+}
+
+.contact-modal-card {
+  background: var(--surface, #ffffff);
+  border-radius: var(--radius-lg, 20px);
+  max-width: 520px;
+  width: 100%;
+  box-shadow: var(--shadow-lg, 0 20px 40px rgba(0, 0, 0, 0.15));
+  overflow: hidden;
+  animation: modalScaleUp 0.25s ease-out;
+  border: 1px solid var(--border, #e2e8f0);
+  box-sizing: border-box;
+}
+
+.contact-modal-header {
+  padding: 24px 28px 18px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--border, #e2e8f0);
+  background: #ffffff;
+}
+
+.contact-header-title-group h2 {
+  margin: 0 0 6px 0;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--text-heading, #0f172a);
+  letter-spacing: -0.3px;
+}
+
+.contact-header-title-group p {
+  margin: 0;
+  font-size: 14.5px;
+  color: var(--text-muted, #64748b);
+  line-height: 1.4;
+}
+
+.contact-modal-close-btn {
+  background: var(--surface-subtle, #f1f5f9);
+  border: none;
+  font-size: 18px;
+  color: var(--text-muted, #64748b);
+  cursor: pointer;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.contact-modal-close-btn:hover {
+  background: #e2e8f0;
+  color: var(--text-heading, #0f172a);
+}
+
+.contact-modal-body {
+  padding: 22px 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: #ffffff;
+}
+
+/* Swap Context Banner */
+.contact-swap-context {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--surface-subtle, #f8fafc);
+  border: 1px solid var(--border, #e2e8f0);
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 13px;
+  color: #475569;
+}
+
+.contact-swap-context strong {
+  color: var(--text-heading, #0f172a);
+}
+
+/* Contact Option Cards */
+.contact-channels-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.contact-channel-card {
+  border: 1.5px solid var(--border, #e2e8f0);
+  border-radius: 14px;
+  padding: 16px;
+  transition: all 0.2s ease;
+  background: #ffffff;
+}
+
+.contact-channel-card:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.contact-channel-card.email-card {
+  border-color: #e0e7ff;
+  background: #fdfefe;
+}
+
+.contact-channel-card.whatsapp-card {
+  border-color: #dcfce7;
+  background: #fdfefe;
+}
+
+.contact-channel-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.contact-channel-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.channel-icon-badge {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+}
+
+.email-icon-badge {
+  background: #eef2ff;
+  color: #4f46e5;
+}
+
+.whatsapp-icon-badge {
+  background: #ecfdf5;
+  color: #10b981;
+}
+
+.channel-name {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--text-heading, #0f172a);
+  margin: 0 0 2px 0;
+}
+
+.channel-target {
+  font-size: 13px;
+  color: var(--text-muted, #64748b);
+  margin: 0;
+}
+
+/* Big Action Link Buttons */
+.btn-contact-action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 20px;
+  border-radius: 10px;
+  font-size: 14.5px;
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  border: none;
+  min-width: 130px;
+}
+
+.btn-email-action {
+  background: linear-gradient(135deg, #6366f1 0%, #4f46e5 100%);
+  color: #ffffff;
+  box-shadow: 0 3px 10px rgba(99, 102, 241, 0.3);
+}
+
+.btn-email-action:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 14px rgba(99, 102, 241, 0.4);
+}
+
+.btn-whatsapp-action {
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ffffff;
+  box-shadow: 0 3px 10px rgba(16, 185, 129, 0.3);
+}
+
+.btn-whatsapp-action:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 14px rgba(16, 185, 129, 0.4);
+}
+
+/* Pre-populated Message Preview Details */
+.message-preview-details {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px dashed var(--border, #e2e8f0);
+}
+
+.preview-toggle-btn {
+  background: none;
+  border: none;
+  color: var(--primary, #6366f1);
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.preview-toggle-btn:hover {
+  text-decoration: underline;
+}
+
+.preview-content-box {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  padding: 10px 12px;
+  margin-top: 8px;
+  font-size: 12.5px;
+  color: #334155;
+  line-height: 1.5;
+  position: relative;
+  white-space: pre-line;
+}
+
+.btn-copy-preview {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  background: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #475569;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.btn-copy-preview:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+/* Privacy & Safety Notice */
+.contact-privacy-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background: #fefce8;
+  border: 1px solid #fef08a;
+  border-radius: 10px;
+  padding: 10px 14px;
+  font-size: 12px;
+  color: #854d0e;
+  line-height: 1.45;
+}
+
+.contact-privacy-note span {
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.contact-modal-footer {
+  padding: 16px 28px 20px;
+  display: flex;
+  justify-content: flex-end;
+  border-top: 1px solid var(--border, #e2e8f0);
+  background: var(--surface-subtle, #f8fafc);
+}
+
+.btn-close-modal {
+  background: var(--surface, #ffffff);
+  color: var(--text, #334155);
+  border: 1px solid var(--border, #cbd5e1);
+  padding: 9px 20px;
+  border-radius: var(--radius-sm, 8px);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-close-modal:hover {
+  background: #e2e8f0;
+}
+
+@keyframes modalFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes modalScaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Readable text inside the contact modal */
+.contact-modal-card .contact-modal-header h2 {
+  color: #0f172a;
+}
+
+.contact-modal-card .contact-header-title-group p {
+  color: #475569;
+}
+
+.contact-modal-card .channel-name {
+  color: #0f172a;
+  font-weight: 600;
+}
+
+.contact-modal-card .channel-target {
+  color: #334155;
+}
+
+/* The dark "Active SkillSwap" pill needs light text */
+.contact-modal-card .contact-swap-context {
+  color: #cbd5e1;
+}
+
+.contact-modal-card .contact-swap-context strong {
+  color: #ffffff;
+}
+

@@ -1,0 +1,46 @@
+databases:
+  - name: community-skill-swap-db
+    databaseName: community_skill_swap
+    user: skillswap
+    plan: basic-256mb
+    region: frankfurt
+    postgresMajorVersion: "17"
+
+services:
+  - type: web
+    name: community-skill-swap-api
+    runtime: docker
+    plan: starter
+    region: frankfurt
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/health
+    envVars:
+      - key: ASPNETCORE_ENVIRONMENT
+        value: Production
+      - key: DB_HOST
+        fromDatabase:
+          name: community-skill-swap-db
+          property: host
+      - key: DB_PORT
+        fromDatabase:
+          name: community-skill-swap-db
+          property: port
+      - key: DB_NAME
+        fromDatabase:
+          name: community-skill-swap-db
+          property: database
+      - key: DB_USER
+        fromDatabase:
+          name: community-skill-swap-db
+          property: user
+      - key: DB_PASSWORD
+        fromDatabase:
+          name: community-skill-swap-db
+          property: password
+      - key: Jwt__Key
+        sync: false
+      - key: FRONTEND_URL
+        sync: false
+      - key: EmailSettings__SenderPassword
+        sync: false

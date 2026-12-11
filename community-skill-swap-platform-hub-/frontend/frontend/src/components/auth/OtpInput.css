@@ -1,0 +1,86 @@
+/* ==========================================================
+   REUSABLE OTP INPUT STYLES
+   ========================================================== */
+
+.otp-input-group {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  margin: 18px 0;
+}
+
+.otp-digit-box {
+  width: 48px;
+  height: 58px;
+  border-radius: 12px;
+  border: 2px solid var(--border, #cbd5e1);
+  background: var(--surface-subtle, #f8fafc);
+  color: var(--text-heading, #0f172a);
+  font-size: 24px;
+  font-weight: 800;
+  text-align: center;
+  outline: none;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  box-sizing: border-box;
+  font-family: inherit;
+  caret-color: var(--primary, #6366f1);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.02);
+}
+
+.otp-digit-box:focus {
+  border-color: var(--primary, #6366f1);
+  background: #ffffff;
+  box-shadow: 0 0 0 4px var(--primary-glow, rgba(99, 102, 241, 0.2));
+  transform: translateY(-2px);
+}
+
+.otp-digit-box.filled {
+  border-color: var(--primary, #6366f1);
+  background: #ffffff;
+}
+
+.otp-digit-box.error,
+.otp-input-group.has-error .otp-digit-box {
+  border-color: #ef4444;
+  background: #fef2f2;
+  color: #991b1b;
+  box-shadow: 0 0 0 3px rgba(239, 68, 68, 0.15);
+  animation: shake 0.35s ease-in-out;
+}
+
+.otp-digit-box:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+  background: #e2e8f0;
+  border-color: #cbd5e1;
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  20%,
+  60% {
+    transform: translateX(-4px);
+  }
+  40%,
+  80% {
+    transform: translateX(4px);
+  }
+}
+
+@media (max-width: 440px) {
+  .otp-input-group {
+    gap: 6px;
+  }
+
+  .otp-digit-box {
+    width: 40px;
+    height: 50px;
+    font-size: 20px;
+    border-radius: 10px;
+  }
+}

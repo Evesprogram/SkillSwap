@@ -1,0 +1,14 @@
+@CommunitySkillSwap.API_HostAddress = http://localhost:5294
+
+POST {{CommunitySkillSwap_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "alex@skillswap.co.za",
+  "password": "Password123!"
+}
+
+###
+
+GET {{CommunitySkillSwap_HostAddress}}/api/skills?teaching=true
+Accept: application/json

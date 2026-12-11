@@ -1,0 +1,33 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+*.user
+
+# Visual Studio / VS Code
+.vs/
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+dist/
+
+# Env files
+.env
+.env.*
+*.env
+.env.local
+.env.*.local
+
+# Local configuration & publish profiles
+appsettings.local.json
+appsettings.Production.json
+*.PublishProfiles
+*.pubxml
+*.userprefs
+
