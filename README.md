@@ -62,7 +62,8 @@ Full request and response details are in Swagger at `/swagger` when the API is r
 - .NET SDK
 - SQL Server (LocalDB or Express)
 - Node.js
-
+  
+Replace the values in quotes with your own secret key and connection string.
 ### Backend
 ```bash
 cd backend/SkillSwap.Api
